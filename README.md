@@ -2,6 +2,8 @@
 
 Site pessoal e portfólio bilíngue, feito com HTML, CSS e JavaScript puros. Não requer instalação de pacotes, servidor de aplicação, banco de dados ou etapa de compilação. Os caminhos relativos permitem publicar na raiz de um domínio GitHub Pages ou em um repositório de projeto.
 
+O site está publicado em [prof-andrekusumoto.github.io](https://prof-andrekusumoto.github.io/) a partir do repositório [prof-andrekusumoto/prof-andrekusumoto.github.io](https://github.com/prof-andrekusumoto/prof-andrekusumoto.github.io). O GitHub Pages usa a branch `main`, diretório `/ (root)`, e a execução mais recente de `pages build and deployment` foi concluída com sucesso.
+
 ## Conteúdo para personalizar
 
 - `index.html`: estrutura, textos visíveis, endereços de contato e conteúdo das áreas de projetos/publicações.
@@ -13,13 +15,9 @@ Substitua os textos entre colchetes e os exemplos indicados como “Título do p
 
 Atualize os canais de contato na seção `#contato`. O perfil do GitHub já aponta para `https://github.com/prof-andrekusumoto`; o e-mail, LinkedIn e Instagram estão como placeholders. Para projetos, atualize os três artigos `.project-card` com título, descrição, imagem e link. Para publicações, atualize cada linha `.publication-row` com a referência bibliográfica completa, ano e URL/DOI.
 
-## Publicar no GitHub Pages
+## Publicação
 
-O endereço informado para o GitHub foi `https://github.com/prof-andrekusumoto`, que é o perfil/organização e não identifica um repositório específico. Crie ou escolha um repositório para este site e envie os arquivos do projeto para a raiz da branch `main`. No repositório, abra **Settings → Pages**, escolha **Deploy from a branch**, selecione `main` e `/ (root)` e salve. O GitHub Pages disponibilizará o site após concluir a implantação.
-
-Se optar por um site de usuário/organização, o repositório deve ter o nome `<usuario-ou-organizacao>.github.io`. Se optar por um site de projeto, o endereço terá o formato `https://<usuario-ou-organizacao>.github.io/<repositorio>/`. Os links de CSS, JavaScript, favicon e imagens já usam caminhos relativos para funcionar nos dois casos.
-
-Antes de publicar, atualize também o título, a descrição e as referências de compartilhamento no `<head>` de `index.html` para incluir o endereço final quando ele estiver definido. O domínio e o nome do repositório ainda não foram especificados.
+O site é publicado pelo GitHub Pages a partir da raiz da branch `main` deste repositório. Para enviar alterações, atualize os arquivos do projeto em `main`; o GitHub Pages iniciará uma nova implantação automaticamente. As execuções podem ser acompanhadas na aba **Actions** do repositório.
 
 ## Executar localmente
 
