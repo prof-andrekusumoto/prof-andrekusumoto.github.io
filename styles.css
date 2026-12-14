@@ -228,3 +228,23 @@ button { color: inherit; }
   .portrait-placeholder { min-height: 320px; }
   .publication-main h3 { font-size: 1.1rem; }
 }
+
+.portrait-image {
+  display: block;
+  width: 100%;
+  height: clamp(310px, 43vw, 590px);
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+@media (max-width: 800px) {
+  .portrait-image {
+    height: 400px;
+  }
+}
+
+@media (max-width: 380px) {
+  .portrait-image {
+    height: 320px;
+  }
+}
